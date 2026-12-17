@@ -1,73 +1,45 @@
-Hey there!
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" width="387" alt="Alberto Migliorato. Co-founder & CTO at a stealth startup, Tech Lead at Pluggers.">
+</picture>
+</p>
 
-I am a graduate AI & Software Engineer from Italy.
+Engineer in Torino and Messina, studying AI at Politecnico di Torino.
+Before Pluggers, AI Engineer at [Nebuly](https://nebuly.com), where I built the evaluation lab for its language models.
+Before AI, years of Java for Minecraft servers.
 
-I started my coding career in 2016 as a Java junior developer for Minecraft networks. Later in the years, I have made several freelance commissions and started the development of my own network, Novaverse, together with [@sgdc3](https://github.com/sgdc3).
+**Things I built**
 
-In 2018 I began coding [Nyx](https://builtbybit.com/resources/18731/), an alts & auto-login management plugin.
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nyx-dark.png">
+    <img src="assets/nyx-light.png" width="56" height="56" alt="Nyx">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/powerlib-dark.png">
+    <img src="assets/powerlib-light.png" width="56" height="56" alt="PowerLib">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/verdica-dark.png">
+    <img src="assets/verdica-light.png" width="56" height="56" alt="Verdica">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/keyward-dark.png">
+    <img src="assets/keyward-light.png" width="56" height="56" alt="keyward">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/novaverse-dark.png">
+    <img src="assets/novaverse-light.png" width="56" height="56" alt="Novaverse">
+  </picture>
+</p>
 
-In July 2020, I pushed the first commit for [PowerLib](https://github.com/albemiglio/powerlib), a Java library for Spigot and BungeeCord development.
+- [Nyx](https://builtbybit.com/resources/18731): authentication plugin for Minecraft proxies, about 400 customers
+- [PowerLib](https://github.com/albemiglio/PowerLib): the library under Nyx and the Novaverse plugins, up to 160 servers at once
+- [Verdica](https://verdica.cloud): keeps a team's decisions as files in the repo and checks every pull request against them
+- [keyward](https://github.com/albemiglio/keyward): a Claude Code plugin that keeps API keys out of your prompts
+- [Novaverse](https://novaverse.it): the Minecraft network I co-founded in 2022, 30+ plugins
 
-I graduated in September 2024 in Computer Engineering; I am now enrolled in the AI & Data Analytics MSc course at PoliTo.
+Python, Java, TypeScript, Rust, C.
 
-October 2025 to April 2026, I served full time as AI Engineer at [Nebuly](https://nebuly.com).
-
-## Skills
-
-### My Tech Stack
-
-#### Programming Languages
-![Java](https://img.shields.io/badge/Java%20%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python%20%E2%98%85%E2%98%85%E2%98%85%E2%98%85-14354C?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C%20%E2%98%85%E2%98%85-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust%20%E2%98%85-000000?style=for-the-badge&logo=rust&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript%20%E2%98%85-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-#### Machine Learning and Data Science libraries
-
-![Spark](https://img.shields.io/badge/spark-EE4C2C?style=for-the-badge&logo=spark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-A42E2B?style=for-the-badge&logo=hadoop&logoColor=white)
-![SciKit](https://img.shields.io/badge/Scikit-00C4CC?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-
-#### Build systems
-
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=ApacheMaven&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=Gradle&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![GNU make](https://img.shields.io/badge/Make-A42E2B?style=for-the-badge&logo=gnu&logoColor=white)
-
-
-#### Current Tools and IDEs
-
-![JetBrains](https://img.shields.io/badge/JetBrains-FF0066?style=for-the-badge&logo=JetBrains&logoColor=white)
-![IntelliJ](https://img.shields.io/badge/IntelliJ%20IDEA-0000FF?style=for-the-badge&logo=IntelliJIDEA&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-21D/89?style=for-the-badge&logo=PyCharm&logoColor=white)
-![CLion](https://img.shields.io/badge/CLion-00A8E1?style=for-the-badge&logo=clion&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
-
-### Next steps
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
-![Q#](https://img.shields.io/badge/Q%23-570861?style=for-the-badge&logoColor=white)
-
-
-## Other platforms
-
-[![Linkedin](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/albertomigliorato)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/albemiglio)
-
-
-## Github statistics
-
-[![trophy](https://trophy.benkou.dev/?username=AlbeMiglio&theme=onedark&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
-[![my github stats](https://github-stats-extended.vercel.app/api?username=AlbeMiglio)](https://github.com/stats-organization/github-stats-extended)
+[albemiglio.it](https://albemiglio.it) · [LinkedIn](https://linkedin.com/in/albertomigliorato) · dev@albemiglio.it
